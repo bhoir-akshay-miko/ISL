@@ -16,7 +16,7 @@ const founders = [
     role: "CO-FOUNDER & CEO",
     texture: vein,
     bio: "Has led the company since its founding in 2015, from Miko’s first robots to the Inner Sky Labs platform. Sets the company’s direction and its bet on safety as the gate for physical AI.",
-    tags: ["Leadership", "IIT Bombay"],
+    tags: ["Business Development"],
   },
   {
     name: "Prashant Iyengar",
@@ -24,7 +24,7 @@ const founders = [
     role: "CO-FOUNDER & CTO",
     texture: circuit,
     bio: "Drives the company’s core technology and research, drawing on experience across AI, mathematics and IT. Holds patents in AI and mathematics, and an M.Tech from IIT Bombay.",
-    tags: ["Technology", "Research", "IIT Bombay"],
+    tags: ["Technology", "Research", "IIT"],
   },
   {
     name: "Chintan Raikar",
@@ -32,7 +32,7 @@ const founders = [
     role: "CO-FOUNDER & COO",
     texture: waves,
     bio: "Runs supply chain and operations. Before co-founding the company, rolled out industry-grade simulation software for some of the world’s leading automotive companies.",
-    tags: ["Operations", "Supply chain", "IIT Bombay"],
+    tags: ["Operations", "Supply chain", "IIT"],
   },
 ];
 
@@ -78,12 +78,12 @@ export default function Founders() {
       <figure data-in="rise" className={styles.quote}>
         <Corners size={16} offset={-1} />
         <blockquote className="display">
-          “Every robot company will eventually have to answer one question: why should anyone trust
+          “Every company will eventually have to answer one question: why should anyone trust
           this machine near a <span className="dust">person.</span>”
         </blockquote>
         <figcaption>
           <strong>Sneh Vaswani</strong>
-          Co-founder &amp; CEO, Inner Sky Labs
+          Co-Founder &amp; CEO, Inner Sky Labs
         </figcaption>
       </figure>
     </Section>

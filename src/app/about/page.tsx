@@ -36,7 +36,7 @@ export default function About() {
         <Mission />
         <Story />
         <Founders />
-        <Where />
+        {/* <Where /> */}
         <Closing />
       </main>
       <Footer />

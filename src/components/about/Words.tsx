@@ -3,8 +3,17 @@
 import { Fragment, useEffect, useRef } from "react";
 import { trackScrollProgress } from "@/lib/scrollProgress";
 
-/** A statement whose words light up (`data-lit`) one by one as it scrolls up the window. */
+/**
+ * A statement whose words light up (`data-lit`) one by one as it scrolls up the
+ * window. Words between *asterisks* are set in dust.
+ */
 export default function Words({ children, className }: { children: string; className?: string }) {
+  const words = children
+    .split("*")
+    .flatMap((part, i) =>
+      part.split(" ").filter(Boolean).map((word) => ({ word, dust: i % 2 === 1 })),
+    );
+
   const ref = useRef<HTMLParagraphElement>(null);
 
   useEffect(() => {
@@ -19,10 +28,10 @@ export default function Words({ children, className }: { children: string; class
 
   return (
     <p ref={ref} className={className}>
-      {children.split(" ").map((word, i) => (
+      {words.map(({ word, dust }, i) => (
         <Fragment key={i}>
           {i > 0 && " "}
-          <span>{word}</span>
+          <span className={dust ? "dust" : undefined}>{word}</span>
         </Fragment>
       ))}
     </p>

@@ -18,7 +18,7 @@ const events = [
   {
     date: "2015–25",
     title: "Miko goes global",
-    text: "Miko companion robots reach children in more than 140 countries. Its safety system spends ten years deciding what a robot may say to a child, the groundwork for Kavach.",
+    text: "Miko robots reach children in more than 140 countries. Its safety system spends ten years deciding what a robot may say to a child, the groundwork for Kavach.",
   },
   {
     date: "Oct 2026",

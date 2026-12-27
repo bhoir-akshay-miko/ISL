@@ -20,7 +20,7 @@ export default function Closing() {
         <div data-in="rise" className={`${shared.actions} ${styles.actions}`} style={delay(3)}>
           <ButtonLink href="/#meet">Book a meeting at CES&nbsp;→</ButtonLink>
           <ButtonLink href="/#whitepaper" variant="outline">
-            Get the Kavach white paper
+            Get the white paper on physical AI Deployement
           </ButtonLink>
         </div>
       </div>

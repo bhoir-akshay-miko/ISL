@@ -9,12 +9,12 @@ const statements = [
   {
     label: "OUR MISSION",
     statement:
-      "Build the perception, action and safety models that let machines work safely among people.",
+      "Build the *perception, action and safety models* that let machines work *safely* among people.",
     text: "We make the models for every step, from sensing to movement, and put Kavach between the plan and the motor, so nothing moves without being checked.",
   },
   {
     label: "OUR VISION",
-    statement: "A world where every machine that moves near a person has a reason to be trusted.",
+    statement: "A world where *every machine that moves* near a person has a *reason to be trusted*.",
     text: "As robots leave the lab for factories, classrooms and homes, trust becomes the gating factor. We want the people who deploy machines to set the safety rules themselves, in their own terms.",
   },
 ];
@@ -65,9 +65,9 @@ export default function Mission() {
       </div>
 
       <div className={styles.brandLine}>
-        <div data-in="rise" className="eyebrow">
+        {/* <div data-in="rise" className="eyebrow">
           OUR BRAND LINE
-        </div>
+        </div> */}
         <p className="display">
           <Lines lines={["The intelligence to act.", "*The judgment to stop.*"]} />
         </p>

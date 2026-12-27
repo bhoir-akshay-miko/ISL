@@ -55,7 +55,7 @@ export default function AboutHeader() {
                 className={styles.logo}
               />
             </Link>
-            <span className={`eyebrow ${styles.tag}`}>ABOUT</span>
+            {/* <span className={`eyebrow ${styles.tag}`}>ABOUT</span> */}
           </div>
           <NavMenu>
             <Link href="/" className={styles.link}>
